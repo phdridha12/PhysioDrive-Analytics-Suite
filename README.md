@@ -1,4 +1,10 @@
 # PhysioDrive Analytics Suite
+
+![PhysioDrive Analytics Suite](physiodrive_app.jpg)
+
+# PhysioDrive Analytics Suite
+
+
 ### Developed by PhD Farah Ridha
 
 Interactive Streamlit + Plotly application for analyzing and visualizing
