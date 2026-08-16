@@ -9,8 +9,7 @@
 
 Interactive Streamlit + Plotly application for analyzing and visualizing
 multi-modal driver biosignals (ECG, BVP, EDA, Respiration) — built for
-drowsiness and physiological-state monitoring research (HADRIAN-LAS and
-compatible datasets).
+drowsiness and physiological-state monitoring research.
 
 ## Setup (Anaconda)
 
