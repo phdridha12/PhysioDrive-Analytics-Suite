@@ -28,8 +28,7 @@ This opens the app in your browser (default: http://localhost:8501).
    (expects columns: `chunk`/`Chunks`, `TIMESTAMP`, `Resp`, `ECG`, `BVP`, `EDA`;
    `,` or `;` separated — both are auto-detected).
 2. **Pick the active driver** if you uploaded several files.
-3. **Navigate chunks** — Baseline (Start), Chunk 1–36, the Adverse Meteorological
-   Event chunk, and End are all selectable.
+3. **Navigate chunks** — Baseline (Start), Chunk 1-"X", and End are all selectable.
 4. **Zoom the window** — 5s / 10s / 30s presets, full chunk, or a custom
    time range slider.
 5. **Signal Explorer tab** — synchronized ECG/BVP/EDA/Respiration plots with
